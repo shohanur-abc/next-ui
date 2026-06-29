@@ -1,0 +1,317 @@
+[
+    {
+        "name": "Floating Stats Cards",
+        "description": "Glassmorphism stat cards that gently levitate with a staggered float.",
+        "tags": [
+            "card",
+            "looping"
+        ],
+        "filePath": "01-stats-v1",
+        "span": 2
+    },
+    {
+        "name": "Pulse-Glow Search",
+        "description": "A search input ringed by a breathing glow halo with a pulsing icon.",
+        "tags": [
+            "input",
+            "looping"
+        ],
+        "filePath": "02-search-v1"
+    },
+    {
+        "name": "Fade-In Toast",
+        "description": "A success toast notification fading into view.",
+        "tags": [
+            "toast",
+            "entrance"
+        ],
+        "filePath": "03-fade-in"
+    },
+    {
+        "name": "Slide-Up Headline",
+        "description": "A headline with subtext rising into view from below.",
+        "tags": [
+            "entrance"
+        ],
+        "filePath": "04-slide-up"
+    },
+    {
+        "name": "Slide-In Sidebar",
+        "description": "A sidebar menu sliding in from the left, staggered per item.",
+        "tags": [
+            "nav",
+            "entrance"
+        ],
+        "filePath": "05-slide-in-left"
+    },
+    {
+        "name": "Slide-In Chat Message",
+        "description": "A chat message bubble arriving from the right.",
+        "tags": [
+            "chat",
+            "entrance"
+        ],
+        "filePath": "06-slide-in-right"
+    },
+    {
+        "name": "Zoom-In Confirmation",
+        "description": "A success confirmation popping into view with scale.",
+        "tags": [
+            "badge",
+            "entrance"
+        ],
+        "filePath": "07-zoom-in"
+    },
+    {
+        "name": "Shimmer Skeleton",
+        "description": "Content placeholders with a travelling sheen for loading states.",
+        "tags": [
+            "loading",
+            "skeleton"
+        ],
+        "filePath": "08-skeleton-shimmer",
+        "span": 2
+    },
+    {
+        "name": "Bounce-In Welcome",
+        "description": "A welcome card springing into view with an overshoot.",
+        "tags": [
+            "card",
+            "entrance"
+        ],
+        "filePath": "09-bounce-in"
+    },
+    {
+        "name": "Flip-In Card",
+        "description": "A pricing card flipping in on the X axis in 3D.",
+        "tags": [
+            "card",
+            "entrance"
+        ],
+        "filePath": "10-flip-in"
+    },
+    {
+        "name": "Bobbing Icon",
+        "description": "A gently bobbing icon for idle / playful states.",
+        "tags": [
+            "icon",
+            "looping"
+        ],
+        "filePath": "11-bob"
+    },
+    {
+        "name": "Animated Gradient Button",
+        "description": "An animated multi-stop gradient flowing across a CTA button.",
+        "tags": [
+            "button",
+            "looping"
+        ],
+        "filePath": "12-gradient"
+    },
+    {
+        "name": "Heartbeat Badge",
+        "description": "A notification count badge pulsing like a heartbeat.",
+        "tags": [
+            "badge",
+            "looping",
+            "notification"
+        ],
+        "filePath": "13-heartbeat"
+    },
+    {
+        "name": "Ripple Live Indicator",
+        "description": "Expanding rings around a live chat indicator.",
+        "tags": [
+            "chat",
+            "looping",
+            "notification"
+        ],
+        "filePath": "14-ripple"
+    },
+    {
+        "name": "Orbit Loader",
+        "description": "Three dots revolving around a center point.",
+        "tags": [
+            "loading",
+            "spinner"
+        ],
+        "filePath": "15-orbit"
+    },
+    {
+        "name": "Hover-Lift Card",
+        "description": "A testimonial card that rises with a soft shadow on hover.",
+        "tags": [
+            "card",
+            "hover"
+        ],
+        "filePath": "16-hover-lift"
+    },
+    {
+        "name": "Hover-Shine Card",
+        "description": "A diagonal light sweep crossing a pricing card on hover.",
+        "tags": [
+            "card",
+            "hover"
+        ],
+        "filePath": "17-hover-shine"
+    },
+    {
+        "name": "Hover-Tilt Card",
+        "description": "A product thumbnail that tilts in 3D on hover.",
+        "tags": [
+            "card",
+            "hover"
+        ],
+        "filePath": "18-hover-tilt"
+    },
+    {
+        "name": "Hover-Underline Nav",
+        "description": "Animated grow-from-left underline on navigation links.",
+        "tags": [
+            "nav",
+            "hover"
+        ],
+        "filePath": "19-hover-underline"
+    },
+    {
+        "name": "Text Gradient",
+        "description": "A flowing gradient sweeping across headline text.",
+        "tags": [
+            "text"
+        ],
+        "filePath": "20-text-gradient"
+    },
+    {
+        "name": "Shimmer Text",
+        "description": "A light sweep travelling across text.",
+        "tags": [
+            "text"
+        ],
+        "filePath": "21-shimmer-text"
+    },
+    {
+        "name": "Glitch",
+        "description": "RGB-split jitter for headings or error / status states.",
+        "tags": [
+            "text"
+        ],
+        "filePath": "22-glitch"
+    },
+    {
+        "name": "Bounce Dots",
+        "description": "Three dots bouncing in sequence as a typing indicator.",
+        "tags": [
+            "chat",
+            "loading"
+        ],
+        "filePath": "23-bounce-dots"
+    },
+    {
+        "name": "Spin Loader",
+        "description": "Continuously rotating loaders at different speeds and directions.",
+        "tags": [
+            "icon",
+            "looping"
+        ],
+        "filePath": "24-spin"
+    },
+    {
+        "name": "Wiggle Alert",
+        "description": "A rotating oscillation that draws attention to bells and alerts.",
+        "tags": [
+            "icon",
+            "looping",
+            "notification"
+        ],
+        "filePath": "25-wiggle"
+    },
+    {
+        "name": "Swing Badge",
+        "description": "Badges and ornaments swaying like a pendulum from a pivot.",
+        "tags": [
+            "badge",
+            "looping"
+        ],
+        "filePath": "26-swing"
+    },
+    {
+        "name": "Marquee Logo Cloud",
+        "description": "An infinite, seamless logo cloud scrolling horizontally.",
+        "tags": [
+            "looping"
+        ],
+        "filePath": "27-marquee"
+    },
+    {
+        "name": "Spinner Ring",
+        "description": "A rotating arc ring loader, including a disabled loading button.",
+        "tags": [
+            "button",
+            "loading",
+            "spinner"
+        ],
+        "filePath": "28-spinner-ring"
+    },
+    {
+        "name": "Bar Loader",
+        "description": "Indeterminate and determinate traveling bars for progress states.",
+        "tags": [
+            "loading"
+        ],
+        "filePath": "29-bar-loader"
+    },
+    {
+        "name": "Aurora Hero",
+        "description": "A hero with a drifting, blurred aurora of color behind it.",
+        "tags": [
+            "looping"
+        ],
+        "filePath": "30-aurora",
+        "span": 2
+    },
+    {
+        "name": "Spotlight Cards",
+        "description": "A feature card grid that glows under the cursor on hover.",
+        "tags": [
+            "card",
+            "hover"
+        ],
+        "filePath": "31-spotlight",
+        "span": 2
+    },
+    {
+        "name": "Magnetic CTA",
+        "description": "Buttons and icons pulled toward the cursor, springing back on leave.",
+        "tags": [
+            "button",
+            "icon",
+            "hover"
+        ],
+        "filePath": "32-magnetic"
+    },
+    {
+        "name": "Reveal Section",
+        "description": "A heading and panels wiped into view with a directional clip-path.",
+        "tags": [
+            "entrance"
+        ],
+        "filePath": "33-reveal"
+    },
+    {
+        "name": "Count-Up Stats",
+        "description": "Metrics that count up from zero when scrolled into view.",
+        "tags": [
+            "text"
+        ],
+        "filePath": "34-count-up",
+        "span": 2
+    },
+    {
+        "name": "Typewriter",
+        "description": "Text typed out one character at a time with a blinking caret.",
+        "tags": [
+            "text"
+        ],
+        "filePath": "35-typewriter"
+    }
+]
