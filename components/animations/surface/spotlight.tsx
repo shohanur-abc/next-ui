@@ -69,7 +69,7 @@ export function Spotlight<T extends ElementType = "div">({
 
                 <span
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 z-0 motion-reduce:hidden"
+                    className="pointer-events-none absolute inset-0 -z-0 motion-reduce:hidden"
                     style={{
                         opacity: "var(--sp-opacity)",
                         background:

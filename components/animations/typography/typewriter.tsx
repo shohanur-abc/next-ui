@@ -1,6 +1,5 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { Slot, Slottable } from "@radix-ui/react-slot";
 import type { ComponentPropsWithoutRef, ElementType } from "react";
 import { cn } from "@/lib/utils";
 import { useInView } from "@/hooks/use-in-view";
@@ -24,7 +23,6 @@ import { useInView } from "@/hooks/use-in-view";
  */
 export function Typewriter<T extends ElementType = "span">({
     as,
-    asChild,
     className,
     children,
     style,
@@ -40,7 +38,7 @@ export function Typewriter<T extends ElementType = "span">({
     threshold = 0.1,
     ...props
 }: TypewriterProps<T>) {
-    const Component = asChild ? Slot : as || "span";
+    const Component = as || "span";
     const { ref, isInView } = useInView<HTMLSpanElement>({ threshold, once: !loop });
     const [display, setDisplay] = useState("");
     const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -96,8 +94,8 @@ export function Typewriter<T extends ElementType = "span">({
                 style={style}
                 className={cn(className)}
             >
-                <Slottable>{children}</Slottable>
                 {display}
+                {children}
                 {cursor && (
                     <span
                         aria-hidden="true"
@@ -123,7 +121,6 @@ export function Typewriter<T extends ElementType = "span">({
 
 type TypewriterProps<T extends ElementType = "span"> = {
     as?: T;
-    asChild?: boolean;
     /** String to type @default "" */
     text?: string;
     /** ms per character @default 60 */
