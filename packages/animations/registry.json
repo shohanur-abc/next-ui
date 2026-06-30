@@ -321,34 +321,10 @@
         "filePath": "36-hover-glow"
     },
     {
-        "name": "Hover Pop",
-        "description": "A springy scale-up interaction for buttons and small controls.",
-        "tags": ["button", "hover"],
-        "filePath": "37-hover-pop"
-    },
-    {
-        "name": "Hover Swap",
-        "description": "Primary content crossfading into alternate content on hover.",
-        "tags": ["button", "hover"],
-        "filePath": "38-hover-swap"
-    },
-    {
         "name": "Hover Zoom",
         "description": "Media or panel content scaling smoothly inside a clipped hover target.",
         "tags": ["card", "hover"],
         "filePath": "39-hover-zoom"
-    },
-    {
-        "name": "Hover Border",
-        "description": "An animated conic-gradient border that fades in on hover.",
-        "tags": ["card", "hover"],
-        "filePath": "40-hover-border"
-    },
-    {
-        "name": "Press",
-        "description": "A pressed-state scale animation for tactile controls.",
-        "tags": ["button"],
-        "filePath": "41-press"
     },
     {
         "name": "Ripple Click",
@@ -393,18 +369,6 @@
         "filePath": "48-grid-loader"
     },
     {
-        "name": "Infinity Loader",
-        "description": "A dot travelling continuously along a figure-eight path.",
-        "tags": ["loading", "spinner"],
-        "filePath": "49-infinity"
-    },
-    {
-        "name": "Pulse Loader",
-        "description": "A single circular loader breathing between two scales.",
-        "tags": ["loading"],
-        "filePath": "50-pulse-loader"
-    },
-    {
         "name": "Ring Pulse",
         "description": "Concentric rings expanding outward from a center dot.",
         "tags": ["loading"],
@@ -417,34 +381,10 @@
         "filePath": "52-ripple-loader"
     },
     {
-        "name": "Breathing",
-        "description": "A slow opacity and scale pulse for calm ambient states.",
-        "tags": ["looping"],
-        "filePath": "53-breathing"
-    },
-    {
         "name": "Drift",
         "description": "A slow translate and rotate loop for floating UI elements.",
         "tags": ["looping", "card"],
         "filePath": "54-drift"
-    },
-    {
-        "name": "Jelly",
-        "description": "A wobbly squish loop for playful UI accents.",
-        "tags": ["button", "looping"],
-        "filePath": "55-jelly"
-    },
-    {
-        "name": "Orbit Ring",
-        "description": "Dots arranged on a ring rotating together.",
-        "tags": ["loading", "spinner"],
-        "filePath": "56-orbit-ring"
-    },
-    {
-        "name": "Pulse Scale",
-        "description": "An element gently scaling up and down forever.",
-        "tags": ["looping", "card"],
-        "filePath": "57-pulse-scale"
     },
     {
         "name": "Shake",
@@ -477,28 +417,10 @@
         "filePath": "62-dotted-grid"
     },
     {
-        "name": "Gradient Border",
-        "description": "A rotating conic-gradient frame around content.",
-        "tags": ["card", "looping"],
-        "filePath": "63-gradient-border"
-    },
-    {
-        "name": "Grid Pulse",
-        "description": "A dot grid pulsing outward from its center.",
-        "tags": ["looping"],
-        "filePath": "64-grid-pulse"
-    },
-    {
         "name": "Mesh",
         "description": "An animated cross-hatched gradient mesh overlay.",
         "tags": ["card", "looping"],
         "filePath": "65-mesh"
-    },
-    {
-        "name": "Neon Glow",
-        "description": "A pulsing neon outer-glow frame.",
-        "tags": ["card", "looping"],
-        "filePath": "66-neon-glow"
     },
     {
         "name": "Scanline",

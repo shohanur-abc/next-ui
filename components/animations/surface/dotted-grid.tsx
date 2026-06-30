@@ -19,9 +19,9 @@ export function DottedGrid<T extends ElementType = "div">({
     style,
 
     size = 24,
-    opacity = 30,
+    opacity = 70,
     color = "var(--border)",
-    dotSize = 1.5,
+    dotSize = 2,
     ...props
 }: DottedGridProps<T>) {
     const Component = asChild ? Slot : as || "div";
