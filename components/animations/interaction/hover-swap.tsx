@@ -30,9 +30,9 @@ export function HoverSwap<T extends ElementType = "div">({
                 "--hs-dur": `${duration}ms`,
                 ...style,
             } as ComponentPropsWithoutRef<T>["style"]}
-            className={cn("relative", className)}
+            className={cn("group/h relative", className)}
         >
-            <span className="transition-all motion-reduce:transition-none" style={{
+            <span className="transition-all group-hover/h:opacity-0 motion-reduce:transition-none" style={{
                 transitionDuration: "var(--hs-dur)",
             }}>
                 {children}

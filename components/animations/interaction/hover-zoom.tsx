@@ -34,10 +34,10 @@ export function HoverZoom<T extends ElementType = "div">({
                 "--hz-scale": scale,
                 ...style,
             } as ComponentPropsWithoutRef<T>["style"]}
-            className={cn("transition-transform", className)}
+            className={cn("group/hz transition-transform", className)}
         >
             <span
-                className="block transition-transform duration-300 motion-reduce:transition-none"
+                className="block transition-transform duration-300 group-hover/hz:scale-(--hz-scale) motion-reduce:transition-none"
                 style={{ "--hz-scale": scale, transitionDuration: `${duration}ms` } as React.CSSProperties}
             >
                 {children}

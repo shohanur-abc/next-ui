@@ -313,5 +313,197 @@
             "text"
         ],
         "filePath": "35-typewriter"
+    },
+    {
+        "name": "Hover Glow",
+        "description": "A soft box-shadow glow that appears when a card is hovered.",
+        "tags": ["card", "hover"],
+        "filePath": "36-hover-glow"
+    },
+    {
+        "name": "Hover Pop",
+        "description": "A springy scale-up interaction for buttons and small controls.",
+        "tags": ["button", "hover"],
+        "filePath": "37-hover-pop"
+    },
+    {
+        "name": "Hover Swap",
+        "description": "Primary content crossfading into alternate content on hover.",
+        "tags": ["button", "hover"],
+        "filePath": "38-hover-swap"
+    },
+    {
+        "name": "Hover Zoom",
+        "description": "Media or panel content scaling smoothly inside a clipped hover target.",
+        "tags": ["card", "hover"],
+        "filePath": "39-hover-zoom"
+    },
+    {
+        "name": "Hover Border",
+        "description": "An animated conic-gradient border that fades in on hover.",
+        "tags": ["card", "hover"],
+        "filePath": "40-hover-border"
+    },
+    {
+        "name": "Press",
+        "description": "A pressed-state scale animation for tactile controls.",
+        "tags": ["button"],
+        "filePath": "41-press"
+    },
+    {
+        "name": "Ripple Click",
+        "description": "A click-origin ripple that expands inside the target.",
+        "tags": ["button"],
+        "filePath": "42-ripple-click"
+    },
+    {
+        "name": "Bars Loader",
+        "description": "Equalizer-style loading bars scaling in sequence.",
+        "tags": ["loading"],
+        "filePath": "43-bars"
+    },
+    {
+        "name": "Cube Loader",
+        "description": "A 3D cube flipping on two axes for loading states.",
+        "tags": ["loading", "spinner"],
+        "filePath": "44-cube"
+    },
+    {
+        "name": "Dots Pulse",
+        "description": "Three dots scaling and fading in a staggered pulse.",
+        "tags": ["loading"],
+        "filePath": "45-dots-pulse"
+    },
+    {
+        "name": "Dots Wave",
+        "description": "Three dots bouncing upward in a wave.",
+        "tags": ["loading"],
+        "filePath": "46-dots-wave"
+    },
+    {
+        "name": "Dual Ring",
+        "description": "Two nested arcs counter-rotating around a shared center.",
+        "tags": ["loading", "spinner"],
+        "filePath": "47-dual-ring"
+    },
+    {
+        "name": "Grid Loader",
+        "description": "A 3x3 grid of squares pulsing in a staggered wave.",
+        "tags": ["loading"],
+        "filePath": "48-grid-loader"
+    },
+    {
+        "name": "Infinity Loader",
+        "description": "A dot travelling continuously along a figure-eight path.",
+        "tags": ["loading", "spinner"],
+        "filePath": "49-infinity"
+    },
+    {
+        "name": "Pulse Loader",
+        "description": "A single circular loader breathing between two scales.",
+        "tags": ["loading"],
+        "filePath": "50-pulse-loader"
+    },
+    {
+        "name": "Ring Pulse",
+        "description": "Concentric rings expanding outward from a center dot.",
+        "tags": ["loading"],
+        "filePath": "51-ring-pulse"
+    },
+    {
+        "name": "Ripple Loader",
+        "description": "A core circle emitting repeating ripple rings.",
+        "tags": ["loading"],
+        "filePath": "52-ripple-loader"
+    },
+    {
+        "name": "Breathing",
+        "description": "A slow opacity and scale pulse for calm ambient states.",
+        "tags": ["looping"],
+        "filePath": "53-breathing"
+    },
+    {
+        "name": "Drift",
+        "description": "A slow translate and rotate loop for floating UI elements.",
+        "tags": ["looping", "card"],
+        "filePath": "54-drift"
+    },
+    {
+        "name": "Jelly",
+        "description": "A wobbly squish loop for playful UI accents.",
+        "tags": ["button", "looping"],
+        "filePath": "55-jelly"
+    },
+    {
+        "name": "Orbit Ring",
+        "description": "Dots arranged on a ring rotating together.",
+        "tags": ["loading", "spinner"],
+        "filePath": "56-orbit-ring"
+    },
+    {
+        "name": "Pulse Scale",
+        "description": "An element gently scaling up and down forever.",
+        "tags": ["looping", "card"],
+        "filePath": "57-pulse-scale"
+    },
+    {
+        "name": "Shake",
+        "description": "Horizontal jitter for error or rejected-action feedback.",
+        "tags": ["feedback"],
+        "filePath": "58-shake"
+    },
+    {
+        "name": "Tada",
+        "description": "A celebratory pop and rotate attention animation.",
+        "tags": ["badge", "looping"],
+        "filePath": "59-tada"
+    },
+    {
+        "name": "Tremor",
+        "description": "A subtle continuous micro-jitter for unstable or live states.",
+        "tags": ["looping"],
+        "filePath": "60-tremor"
+    },
+    {
+        "name": "Beam",
+        "description": "A diagonal light beam sweeping across a surface.",
+        "tags": ["card", "looping"],
+        "filePath": "61-beam"
+    },
+    {
+        "name": "Dotted Grid",
+        "description": "A reusable dot-grid background overlay.",
+        "tags": ["card"],
+        "filePath": "62-dotted-grid"
+    },
+    {
+        "name": "Gradient Border",
+        "description": "A rotating conic-gradient frame around content.",
+        "tags": ["card", "looping"],
+        "filePath": "63-gradient-border"
+    },
+    {
+        "name": "Grid Pulse",
+        "description": "A dot grid pulsing outward from its center.",
+        "tags": ["looping"],
+        "filePath": "64-grid-pulse"
+    },
+    {
+        "name": "Mesh",
+        "description": "An animated cross-hatched gradient mesh overlay.",
+        "tags": ["card", "looping"],
+        "filePath": "65-mesh"
+    },
+    {
+        "name": "Neon Glow",
+        "description": "A pulsing neon outer-glow frame.",
+        "tags": ["card", "looping"],
+        "filePath": "66-neon-glow"
+    },
+    {
+        "name": "Scanline",
+        "description": "A retro horizontal scanline overlay for panels.",
+        "tags": ["card"],
+        "filePath": "67-scanline"
     }
 ]

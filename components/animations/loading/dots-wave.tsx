@@ -33,7 +33,7 @@ export function DotsWave<T extends ElementType = "div">({
                 {...props}
                 role="status"
                 aria-label="Loading"
-                style={{ gap, ...style }}
+                style={{ gap, "--dw-height": `${height}px`, ...style } as ComponentPropsWithoutRef<T>["style"]}
                 className={cn("flex items-end justify-center", className)}
             >
                 {[0, 1, 2].map((i) => (

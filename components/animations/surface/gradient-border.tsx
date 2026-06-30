@@ -41,17 +41,24 @@ export function GradientBorder<T extends ElementType = "div">({
             <Component
                 {...props}
                 style={{
-                    padding: `${padding}px`,
                     borderRadius: radius,
-                    background: `conic-gradient(from 0deg, ${colors.join(", ")})`,
-                    animation: `gb-rotate ${duration}s linear infinite`,
                     ...style,
                 }}
-                className={cn("motion-reduce:animate-none", className)}
+                className={cn("relative overflow-hidden", className)}
             >
                 <span
-                    className="block"
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 motion-reduce:animate-none"
                     style={{
+                        borderRadius: radius,
+                        background: `conic-gradient(from 0deg, ${colors.join(", ")})`,
+                        animation: `gb-rotate ${duration}s linear infinite`,
+                    }}
+                />
+                <span
+                    className="relative block"
+                    style={{
+                        margin: `${padding}px`,
                         borderRadius: `calc(${radius} - ${padding}px)`,
                         background: "var(--card)",
                     }}

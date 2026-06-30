@@ -43,19 +43,26 @@ export function HoverBorder<T extends ElementType = "div">({
                 style={{
                     padding: `${padding}px`,
                     borderRadius: radius,
-                    background: `conic-gradient(from 0deg, ${colors.join(", ")})`,
-                    animation: `hb-rotate ${duration}s linear infinite`,
                     ...style,
                 }}
                 className={cn(
-                    "group/hb opacity-0 transition-opacity motion-reduce:animate-none",
-                    `hover:opacity-100`,
+                    "group/hb relative overflow-hidden bg-none motion-reduce:animate-none",
                     className,
                 )}
             >
                 <span
-                    className="block"
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 opacity-0 transition-opacity group-hover/hb:opacity-100"
                     style={{
+                        borderRadius: radius,
+                        background: `conic-gradient(from 0deg, ${colors.join(", ")})`,
+                        animation: `hb-rotate ${duration}s linear infinite`,
+                    }}
+                />
+                <span
+                    className="relative block"
+                    style={{
+                        margin: `${padding}px`,
                         borderRadius: `calc(${radius} - ${padding}px)`,
                         background: "var(--card)",
                     }}
@@ -65,7 +72,7 @@ export function HoverBorder<T extends ElementType = "div">({
             </Component>
 
             <style href="hover-border-keyframes" precedence="medium">{`
-                .group\/hb {
+                .group\/hb > span[aria-hidden="true"] {
                     transition: opacity ${transition}ms ease;
                 }
                 @keyframes hb-rotate {
